@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ridhm Hub - handcrafted fashion, creative design and original ideas made with heart.">
+  <meta name="theme-color" content="#a35d17">
+  <title>Ridhm Hub | Create. Inspire. Grow.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <p>Welcome to Ridhm Hub - where every idea is made with heart</p>
+  </div>
+
+  <header class="header" id="top">
+    <nav class="navbar" aria-label="Main navigation">
+      <button class="icon-button menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <a class="brand" href="#top" aria-label="Ridhm Hub home">
+        <span>Ridhm Hub</span>
+        <small>Create <b>.</b> Inspire <b>.</b> Grow</small>
+      </a>
+
+      <div class="nav-actions">
+        <button class="icon-button search-button" type="button" aria-label="Search creations">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="icon-button cart-button" type="button" aria-label="Open saved creations">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-count" aria-label="0 saved creations">0</span>
+        </button>
+      </div>
+
+      <div class="mobile-menu" aria-hidden="true">
+        <a href="#home">Home</a>
+        <a href="#story">Our story</a>
+        <a href="#creations">Creations</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-decor hero-decor-left" aria-hidden="true">
+        <img src="./png/dari.png" alt="">
+      </div>
+      <div class="hero-image-wrap" aria-hidden="true">
+        <img class="hero-person" src="./png/nikita.png" alt="">
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow">Creative studio & handmade collection</p>
+        <h1>Ideas that feel<br><em>beautiful.</em></h1>
+        <img class="hero-divider" src="./png/heart.png" alt="" width="1536" height="268">
+        <p class="hero-copy">Creative mind. Digital creator.<br>Building ideas into reality.</p>
+        <a class="button button-primary" href="#creations">Explore creations <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="hero-vase" aria-hidden="true">
+        <img src="./png/vase.png" alt="">
+      </div>
+    </section>
+
+    <section class="intro-section" id="story">
+      <div class="section-heading">
+        <p class="eyebrow">About Ridhm Hub</p>
+        <h2>Crafted by hand,<br><em>designed with heart</em></h2>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-portrait">
+          <img src="./img/dari 2.png" alt="Handcrafted detail" loading="lazy">
+        </div>
+        <div class="intro-copy">
+          <p>Ridhm Hub is a creative space for expressive fashion and handcrafted details. Each piece celebrates individuality, thoughtful design and the beauty of traditional craft.</p>
+          <a class="text-link" href="#gallery">Discover the collection <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <img class="intro-flower" src="./png/flower.png" alt="" loading="lazy">
+      </div>
+    </section>
+
+    <section class="creations-section" id="creations">
+      <div class="section-heading heading-row">
+        <div>
+          <p class="eyebrow">Fresh from the studio</p>
+          <h2>Featured creations</h2>
+        </div>
+        <div class="filter-pills" aria-label="Filter creations">
+          <button class="filter-pill active" type="button" data-filter="all">All</button>
+          <button class="filter-pill" type="button" data-filter="fashion">Fashion</button>
+          <button class="filter-pill" type="button" data-filter="kids">Kids</button>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="fashion" data-name="Ahir Handmade">
+          <div class="product-image">
+            <img src="./img/gagaro.png" alt="Ahir handmade fashion piece" loading="lazy">
+            <button class="save-button" type="button" aria-label="Save Ahir Handmade">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <div>
+              <p class="product-tag">Handmade</p>
+              <h3>Ahir Handmade</h3>
+            </div>
+            <p class="product-price">₹2,500</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="kids" data-name="Little Stars">
+          <div class="product-image">
+            <img src="./img/baby b.png" alt="Kids clothing collection" loading="lazy">
+            <button class="save-button" type="button" aria-label="Save Little Stars">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <div>
+              <p class="product-tag">Kids wear</p>
+              <h3>Little Stars</h3>
+            </div>
+            <p class="product-price">₹500</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="kids" data-name="Baby Bloom">
+          <div class="product-image">
+            <img src="./img/baby g.png" alt="Baby girl clothing collection" loading="lazy">
+            <button class="save-button" type="button" aria-label="Save Baby Bloom">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <div>
+              <p class="product-tag">Baby collection</p>
+              <h3>Baby Bloom</h3>
+            </div>
+            <p class="product-price">₹3,500</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-heading heading-row gallery-heading">
+        <div>
+          <p class="eyebrow">The creative diary</p>
+          <h2>From the gallery</h2>
+        </div>
+        <p>Traditional roots. Contemporary expression.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <button class="gallery-card" type="button" data-image="./img/safo.png" data-title="Safo Collection">
+          <img src="./img/safo.png" alt="Safo collection" loading="lazy">
+          <span><i class="fa-solid fa-expand"></i> View piece</span>
+        </button>
+        <button class="gallery-card" type="button" data-image="./img/choli.png" data-title="Choli Collection">
+          <img src="./img/choli.png" alt="Choli collection" loading="lazy">
+          <span><i class="fa-solid fa-expand"></i> View piece</span>
+        </button>
+        <button class="gallery-card" type="button" data-image="./img/juldhi.png" data-title="Juldhi Collection">
+          <img src="./img/juldhi.png" alt="Juldhi collection" loading="lazy">
+          <span><i class="fa-solid fa-expand"></i> View piece</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="services-section">
+      <div class="section-heading">
+        <p class="eyebrow">Why Ridhm Hub</p>
+        <h2>Made for a meaningful experience</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <i class="fa-solid fa-pen-nib"></i>
+          <h3>Creative design</h3>
+          <p>Original, expressive pieces created with passion and purpose.</p>
+        </article>
+        <article class="feature">
+          <i class="fa-solid fa-hand-sparkles"></i>
+          <h3>Handmade quality</h3>
+          <p>Thoughtful details and careful finishing in every creation.</p>
+        </article>
+        <article class="feature">
+          <i class="fa-solid fa-scissors"></i>
+          <h3>Custom work</h3>
+          <p>Personalized designs shaped around your ideas and needs.</p>
+        </article>
+        <article class="feature">
+          <i class="fa-regular fa-star"></i>
+          <h3>Personal support</h3>
+          <p>Friendly guidance and attention from first idea to final piece.</p>
+        </article>
+      </div>
+      <img class="feature-flower" src="./png/flower 2.png" alt="" loading="lazy">
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-content">
+        <p class="eyebrow">Let’s create together</p>
+        <h2>Have an idea in mind?</h2>
+        <p>Tell us what you imagine and turn it into something special.</p>
+      </div>
+      <a class="button button-light" href="mailto:hello@ridhmhub.com">Start a conversation <i class="fa-solid fa-arrow-right"></i></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand footer-logo" href="#top">
+          <span>Ridhm Hub</span>
+          <small>Create <b>.</b> Inspire <b>.</b> Grow</small>
+        </a>
+        <p>A creative space where ideas take shape and turn into reality.</p>
+        <div class="social-links" aria-label="Social links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <a href="#story">Our story</a>
+        <a href="#creations">Creations</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Connect</a>
+      </div>
+      <div class="footer-column">
+        <h3>Collection</h3>
+        <a href="#creations">New arrivals</a>
+        <a href="#creations">Handmade</a>
+        <a href="#creations">Kids wear</a>
+        <a href="#gallery">Custom work</a>
+      </div>
+      <div class="footer-column">
+        <h3>Contact</h3>
+        <a href="mailto:hello@ridhmhub.com">hello@ridhmhub.com</a>
+        <span>Based in Gujarat, India</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Ridhm Hub. All rights reserved.</p>
+      <a href="#top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <div class="search-overlay" aria-hidden="true">
+    <button class="search-close icon-button" type="button" aria-label="Close search"><i class="fa-solid fa-xmark"></i></button>
+    <form class="search-form" role="search">
+      <label for="search-input">Search creations</label>
+      <div>
+        <input id="search-input" type="search" placeholder="Try “kids” or “handmade”">
+        <button type="submit" aria-label="Submit search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+    </form>
+  </div>
+
+  <dialog class="image-modal">
+    <button class="modal-close icon-button" type="button" aria-label="Close image"><i class="fa-solid fa-xmark"></i></button>
+    <img src="" alt="">
+    <h2></h2>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
